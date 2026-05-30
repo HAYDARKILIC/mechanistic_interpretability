@@ -1,0 +1,7 @@
+numpy>=1.24
+torch>=2.0
+matplotlib>=3.7
+jupyter
+nbformat
+# optional: enables the real GPT-2 path in Week 6 (falls back to a local model if absent)
+transformers>=4.30
